@@ -1,0 +1,12 @@
+Covid sql project
+
+This project explores global COVID-19 data using SQL. The dataset includes information on COVID cases, deaths, population, and vaccinations across countries and continents over time.
+
+The purpose of this project is to analyze the impact of COVID-19 by calculating infection rates, death percentages, and vaccination progress. The analysis focuses on understanding trends at the country, 
+continent, and global level.
+
+I used SQL to compare total cases versus total deaths, calculate the percentage of the population infected, and identify countries with the highest infection and death counts. 
+I also analyzed continent-level and global summaries to provide broader insights.
+
+To demonstrate SQL skills, this project uses joins, CTEs, window functions, aggregate functions, temporary tables, views, and data type conversions. 
+These techniques were applied to clean, transform, and analyze the data efficiently.
